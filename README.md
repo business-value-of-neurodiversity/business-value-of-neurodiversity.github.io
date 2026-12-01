@@ -43,6 +43,12 @@ Pages inside an edition (`/events/<year>/...`) show **only** that edition's own 
 All editions share one set of page templates (`src/events/event-*.njk`); only the data differs.
 Old top-level URLs such as `/schedule/` redirect to `/events/2026/...`.
 
+## Themes (colors)
+
+The site uses a **black and gold** theme taken from the series logo (gold `#ceb07d`; darker gold `#7e612f` for text on light backgrounds). All colors are CSS variables at the top of `src/assets/css/style.css`.
+
+The **March 2026 edition keeps its original red/black look**: every edition page gets a body class `edition-<year>` (e.g. `edition-2026`), and `body.edition-2026` in the stylesheet pins the old palette. Do not remove that block unless you intend to restyle 2026. New editions (2027, ...) use the default black and gold; to freeze an edition's look later, copy the `body.edition-2026` block for its year.
+
 ## Where things live
 
 | What | Where | Who edits |

@@ -9,7 +9,7 @@
   <script>document.documentElement.classList.add("js");</script>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | url }}">
 </head>
-<body class="page-{{ page.fileSlug or 'home' }}">
+<body class="page-{{ page.fileSlug or 'home' }}{% if ev %} edition-{{ ev.slug }}{% endif %}">
   <a class="skip-link" href="#main">Skip to main content</a>
   {% if ev %}{% include "partials/edition-header.njk" %}{% else %}{% include "partials/header.njk" %}{% endif %}
   <main id="main">
