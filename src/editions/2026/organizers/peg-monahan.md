@@ -1,7 +1,7 @@
 ---
-name: "Peg Monahan"
-title: "Associate Director and Employment Advisor, Drexel University Center for Autism and Neurodiversity"
-photo: "/assets/images/editions/2026/people/peg-monahan.jpg"
+name: Peg Monaghan
+title: Associate Director and Employment Advisor, Drexel University Center for Autism and Neurodiversity
+photo: /assets/images/editions/2026/people/peg-monahan.jpg
 order: 10
 ---
 
