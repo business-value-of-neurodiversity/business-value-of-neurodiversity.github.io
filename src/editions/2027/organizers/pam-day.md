@@ -1,7 +1,7 @@
 ---
 name: Pam Day
 title: Workforce Program Supervisor, Jewish Family & Community Services (JFCS) - Career Services in Pittsburgh
-photo: ''
+photo: /assets/images/editions/2027/people/pasted-image-1796748178714.png
 order: 6
 ---
 
