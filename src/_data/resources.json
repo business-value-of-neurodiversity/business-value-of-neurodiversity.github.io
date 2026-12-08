@@ -9,26 +9,20 @@
         {
           "title": "Olitsky Program",
           "url": "https://www.cmu.edu/career/students-and-alumni/access-and-opportunity/olitsky/index.html",
-          "description": "Bridging the gap to meaningful employment for individuals who may identify with having cognitive or emotional differences.",
-          "logo": "/assets/images/series/olitsky-program.png"
+          "logo": "/assets/images/series/olitsky-program.png",
+          "description": "Bridging the gap to meaningful employment for individuals who may identify with having cognitive or emotional differences. Part of CMU's Career & Professional Development Center."
         },
         {
-          "title": "CMU Career & Professional Development Center",
-          "url": "https://www.cmu.edu/career/index.html",
-          "description": "",
-          "logo": ""
+          "title": "VariAbility Lab",
+          "url": "https://cmu-variability.github.io/",
+          "logo": "/assets/images/series/variability logo (for web).png",
+          "description": ""
         },
         {
           "title": "Software and Societal Systems Department",
           "url": "https://s3d.cmu.edu/",
-          "description": "Part of the School of Computer Science at CMU.",
-          "logo": "/assets/images/series/s3d.png"
-        },
-        {
-          "title": "CMU School of Computer Science",
-          "url": "https://www.scs.cmu.edu/",
-          "description": "",
-          "logo": ""
+          "logo": "/assets/images/series/s3d.png",
+          "description": "Part of the Kenneth School of Computer Science at CMU."
         }
       ]
     }
