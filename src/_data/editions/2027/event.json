@@ -31,6 +31,23 @@
   "registration": {
     "url": "",
     "button_label": "Register Here",
-    "prices": []
+    "prices": [
+      {
+        "label": "For-Profit",
+        "amount": "$150"
+      },
+      {
+        "label": "Non-Profit",
+        "amount": "$125"
+      },
+      {
+        "label": "Previously Attended",
+        "amount": "$100"
+      },
+      {
+        "label": "Students (*limited sponsorship opportunities are available)",
+        "amount": "$50"
+      }
+    ]
   }
 }
