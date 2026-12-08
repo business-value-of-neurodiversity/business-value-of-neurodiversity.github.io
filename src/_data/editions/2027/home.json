@@ -1,17 +1,31 @@
 {
-  "headline_line1": "",
-  "headline_line2": "",
+  "headline_line1": "March 2027 Innovating Pittsburgh: The Business Value of Neurodiversity Forum",
+  "headline_line2": "Strengthening Workplaces Through Neuroinclusive Communication",
   "overview_title": "Event Overview",
-  "focus_areas_title": "Focus Areas",
-  "focus_areas": [],
+  "focus_areas_title": "What Makes Neuroinclusive Communication A Business Advantage",
+  "focus_areas": [
+    "Expands and Diversifies Talent Pool",
+    "Strengthens Engagement & Collaboration",
+    "Increases Productivity",
+    "Improves Retention"
+  ],
   "attend_title": "Who Should Attend",
-  "attend_intro": "",
-  "audiences": [],
+  "attend_intro": "Managers, Self-Advocates. HR Professionals, Executive & Senior Leaders, Workplace Allies, Students, Service Providers, Educations - All Industries. All Experience Levels Welcome.",
+  "audiences": [
+    {
+      "name": "Business Insights: Understand the organizational value of neuroinclusion.",
+      "takeaways": [
+        "Lessons From Experience: Learn from lived experiences & industry experts.",
+        "Practical Strategies: Explore communication strategies that strengthen neuroinclusion and performance.",
+        "Connections & Next Steps: Build local relationships and identify opportunities for action."
+      ]
+    }
+  ],
   "hosts_title": "Hosts, Sponsors, & Organizers",
-  "hosted_by_label": "Hosted By",
+  "hosted_by_label": "Hosted By The Olitsky Program and the VarAbility Lab.",
   "sponsors_label": "",
   "sponsors_link_label": "Our Sponsors",
-  "organizers_blurb": "",
+  "organizers_blurb": "A regional collaboration led by employers, community organizations, academic institutions, & neurodivergent leaders & professionals.",
   "organizers_link_label": "Meet the hosts & organizers",
   "closing_cta": ""
 }
