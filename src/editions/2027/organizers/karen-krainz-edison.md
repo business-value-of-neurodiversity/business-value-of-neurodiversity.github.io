@@ -1,7 +1,7 @@
 ---
 name: Karen Krainz Edison
 title: Associate Director, Ace! & TOPS, Ohio State University Nisonger Center
-photo: ''
+photo: /assets/images/editions/2027/people/pasted-image-1796748164811.png
 order: 5
 ---
 
