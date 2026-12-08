@@ -1,3 +1,18 @@
 {
-  "hosts": []
+  "hosts": [
+    {
+      "name": "Olitsky Program",
+      "subtitle": "CMU's Career & Professional Development Center",
+      "url": "https://www.cmu.edu/career/students-and-alumni/access-and-opportunity/olitsky/index.html",
+      "logo": "/assets/images/editions/2027/LOGO - w.o. CMU_transparent.png",
+      "description": ""
+    },
+    {
+      "name": "Software and Societal Systems Department",
+      "subtitle": "CMU's Kenneth C. Griffin School of Computer Science",
+      "url": "https://s3d.cmu.edu/",
+      "logo": "",
+      "description": ""
+    }
+  ]
 }
