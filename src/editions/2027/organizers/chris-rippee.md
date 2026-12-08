@@ -1,7 +1,7 @@
 ---
 name: Chris Rippee
 title: Career Counselor, Jewish Family & Community Services (JFCS) - Career Services in Pittsburgh
-photo: /assets/images/editions/2027/people/pasted-image-1796747870963.png
+photo: /assets/images/editions/2027/people/pasted-image-1796747914230.png
 order: 3
 ---
 
