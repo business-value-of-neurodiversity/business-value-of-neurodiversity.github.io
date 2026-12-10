@@ -21,7 +21,7 @@ eleventyComputed:
     <h2>{{ d.organizers.mission_title }}</h2>
     <ul class="mission-grid">
       {%- for m in d.organizers.mission %}
-      <li><h3>{{ m.title }}</h3><p>{{ m.text }}</p></li>
+      <li>{% if m.icon %}<span class="mission-icon">{% set name = m.icon %}{% include "partials/icon.njk" %}</span>{% endif %}<h3>{{ m.title }}</h3><p>{{ m.text }}</p></li>
       {%- endfor %}
     </ul>
   </section>

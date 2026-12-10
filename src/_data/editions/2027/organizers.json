@@ -8,23 +8,28 @@
   "mission": [
     {
       "title": "Workforce Development",
-      "text": "Shaping pathways that connect neurodivergent talent with opportunity"
+      "text": "Shaping pathways that connect neurodivergent talent with opportunity",
+      "icon": "briefcase"
     },
     {
       "title": "Education to Employment Pipeline",
-      "text": "Building bridges from research and learning to career success"
+      "text": "Building bridges from research and learning to career success",
+      "icon": "graduation-cap"
     },
     {
       "title": "Employer Partnerships",
-      "text": "Driving business value through strategic practices and leadership commitment"
+      "text": "Driving business value through strategic practices and leadership commitment",
+      "icon": "handshake"
     },
     {
       "title": "Community Collaboration",
-      "text": "Cultivating networks and stakeholder relationships that expand reach and sustain long‑term impact"
+      "text": "Cultivating networks and stakeholder relationships that expand reach and sustain long‑term impact",
+      "icon": "users"
     },
     {
       "title": "Lived Experience",
-      "text": "Ensuring authentic perspectives guide every decision and action"
+      "text": "Ensuring authentic perspectives guide every decision and action",
+      "icon": "message-circle"
     }
   ],
   "hosts_title": "Hosts",

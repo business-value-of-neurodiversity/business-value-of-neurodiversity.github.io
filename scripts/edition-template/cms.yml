@@ -16,6 +16,8 @@
           - { name: subtitle, label: "Subtitle", widget: string, required: false }
           - { name: description, label: "Search-engine description", widget: text, required: false }
           - { name: logo, label: "Edition logo (optional)", widget: image, required: false }
+          - { name: logo_alt, label: "Edition logo: full text description for screen readers (leave blank to use title, subtitle and date)", widget: text, required: false }
+          - { name: pricing_label, label: "Label above the ticket prices (e.g. Pricing; leave blank for none)", widget: string, required: false }
           - { name: contact_email, label: "Contact email", widget: string, required: false }
           - { name: date, label: "Date", widget: string, required: false }
           - { name: time, label: "Event time", widget: string, required: false }
@@ -66,9 +68,19 @@
         fields:
           - { name: headline_line1, label: "Headline (red, line 1)", widget: string, required: false }
           - { name: headline_line2, label: "Headline (black, line 2)", widget: string, required: false }
+          - { name: banner_text, label: "Highlight text under the edition logo (gold banner)", widget: text, required: false }
+          - { name: overview_image_title, label: "Overview graphic: heading shown above it (black box with white text)", widget: string, required: false }
+          - { name: overview_image, label: "Overview graphic (replaces the dark Overview section when set)", widget: image, required: false }
+          - { name: overview_image_alt, label: "Overview graphic: full text description for screen readers (describe everything the graphic says)", widget: text, required: false }
           - { name: overview_title, label: "Overview heading", widget: string, required: false }
           - { name: focus_areas_title, label: "Focus areas heading", widget: string, required: false }
           - { name: focus_areas, label: "Focus areas", widget: list, field: { name: area, label: Area, widget: string }, required: false }
+          - { name: attend_image_title, label: "Audience graphic: heading shown above it (black box with white text)", widget: string, required: false }
+          - { name: attend_image, label: "Audience graphic (replaces the Who Should Attend section when set)", widget: image, required: false }
+          - { name: attend_image_alt, label: "Audience graphic: full text description for screen readers (describe everything the graphic says)", widget: text, required: false }
+          - { name: takeaways_image_title, label: "Takeaways graphic: heading shown above it (black box with white text)", widget: string, required: false }
+          - { name: takeaways_image, label: "Takeaways graphic (shown under the audience graphic)", widget: image, required: false }
+          - { name: takeaways_image_alt, label: "Takeaways graphic: full text description for screen readers (describe everything the graphic says)", widget: text, required: false }
           - { name: attend_title, label: "“Who should attend” heading", widget: string, required: false }
           - { name: attend_intro, label: "“Who should attend” intro", widget: string, required: false }
           - name: audiences
@@ -154,6 +166,7 @@
             fields:
               - { name: title, label: "Title", widget: string, required: false }
               - { name: text, label: "Description", widget: text, required: false }
+              - { name: icon, label: "Icon", widget: select, required: false, options: [{ label: "None", value: "" }, { label: "Briefcase (work)", value: briefcase }, { label: "Graduation cap (education)", value: graduation-cap }, { label: "Handshake (partnership)", value: handshake }, { label: "People (community)", value: users }, { label: "Speech bubble (voices)", value: message-circle }, { label: "Heart", value: heart }, { label: "Target (goals)", value: target }, { label: "Star", value: star }], default: "" }
           - { name: hosts_title, label: "Hosts heading", widget: string, required: false }
           - { name: network_title, label: "Network heading", widget: string, required: false }
 

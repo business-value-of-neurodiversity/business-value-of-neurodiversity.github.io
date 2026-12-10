@@ -1,4 +1,8 @@
 {
+  "banner_text": "Explore practical strategies to make workplace communication more inclusive, strengthen the employee experience, and drive organizational performance.",
+  "overview_image_title": "Why You Should Attend",
+  "overview_image": "/assets/images/editions/2027/why-attend-cards.png",
+  "overview_image_alt": "Four areas: 1. Recruitment: clear descriptions and a transparent process lead to a broader and more diverse talent pool. 2. Management: attention to communication preferences leads to increased engagement and collaboration. 3. Development: direct and tailored feedback leads to stronger productivity. 4. Retention: representation and open dialogue lead to greater workforce stability.",
   "headline_line1": "",
   "headline_line2": "",
   "overview_title": "Neuroinclusive Communication = A Business Advantage",
@@ -11,6 +15,12 @@
   ],
   "attend_title": "Who Should Join You",
   "attend_intro": "Managers, Self-Advocates. HR Professionals, Executive & Senior Leaders, Workplace Allies, Students, Service Providers, Educations - All Industries. All Experience Levels Welcome.",
+  "attend_image_title": "Who Should Join You",
+  "attend_image": "/assets/images/editions/2027/who-join-boxes.png",
+  "attend_image_alt": "Managers and supervisors, self-advocates, HR professionals, executive and senior leaders, workplace allies, students, service providers, and educators. Any industry. Any business. Any organization.",
+  "takeaways_image_title": "What You'll Leave With",
+  "takeaways_image": "/assets/images/editions/2027/leave-with-boxes.png",
+  "takeaways_image_alt": "Four takeaways. 1. Business Insights: understand the organizational value of neuroinclusion. 2. Lessons from Experience: learn from lived experiences and industry experts. 3. Practical Strategies: explore communication strategies that strengthen inclusion and performance. 4. Connections & Next Steps: build local relationships and identify opportunities for action.",
   "audiences": [
     {
       "name": "What You'll Take With You",

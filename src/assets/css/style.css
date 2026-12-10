@@ -280,3 +280,53 @@ body.edition-2026 {
 .resource-list a, .edition-card h2 a { display: inline-block; padding: 8px 0; }
 /* A10: respect reduced-motion preference */
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+
+/* Edition banner logo: full page width (edge to edge). The March 2026 edition keeps its original
+   centered, 620px logo (see body.edition-2026 above), so this only applies to newer editions. */
+body:not(.edition-2026) .hero:has(.hero-logo) { padding: 0; }
+body:not(.edition-2026) .hero:has(.hero-logo) > .wrap { max-width: none; padding: 0; }
+body:not(.edition-2026) .hero:has(.hero-logo) .hero-logo { display: block; width: 100%; height: auto; margin: 0 auto; }
+body:not(.edition-2026) .hero:has(.hero-logo) > .wrap > :not(.hero-logo):not(.visually-hidden) { padding-left: 20px; padding-right: 20px; }
+body:not(.edition-2026) .hero:has(.hero-logo) .cta { padding-bottom: 24px; }
+
+/* Gold highlight banner under an edition logo (text size just above the overview heading: 1.9rem -> 2.1rem; 1.5rem -> 1.65rem on phones) */
+.intro-banner { background: var(--accent); color: #000; text-align: center; padding: 28px 0; }
+.intro-banner p { margin: 0 auto; max-width: 900px; font-size: 2.1rem; font-weight: 700; line-height: 1.3; }
+@media (max-width: 600px) { .intro-banner { padding: 22px 0; } .intro-banner p { font-size: 1.65rem; } }
+
+/* Edition graphics: each sits in a "card" styled like the site's .audience cards
+   (white, light border, gold top rule, 4px corners) with a bold uppercase header.
+   The card is 60% of the page width on desktop; the graphic fills it. The header is deliberately larger
+   than the text inside the graphics. Tablets and phones get wider cards so the graphic text stays legible. */
+.overview-graphic { background: #fff; padding: 24px 0; }
+.overview-graphic + .overview-graphic { padding-top: 0; }
+.overview-graphic > .wrap { box-sizing: border-box; width: 60%; max-width: none; margin: 0 auto; padding: 16px 18px; background: #fff; border: 1px solid #ddd; border-top: 6px solid var(--accent); border-radius: 4px; }
+.overview-graphic .group-title { margin: 0 0 10px; padding: 0; font-size: 1.9rem; line-height: 1.3; text-align: left; text-transform: uppercase; background: none; color: inherit; }
+.overview-graphic img { display: block; width: 100%; height: auto; margin: 0 auto; }
+@media (max-width: 900px) { .overview-graphic > .wrap { width: 90%; } .overview-graphic .group-title { font-size: 1.6rem; } }
+@media (max-width: 600px) { .overview-graphic > .wrap { width: calc(100% - 24px); padding: 12px; } .overview-graphic .group-title { font-size: 1.35rem; } }
+
+/* Schedule (newer editions; March 2026 keeps its original look): larger black session types, gold break/lunch bars with black text */
+body:not(.edition-2026) .agenda .type { color: #000; font-size: 1.1rem; text-transform: none; letter-spacing: .02em; }
+/* time column right-justified (when the time sits beside the session; on phones it stacks above it, so it stays left) */
+@media (min-width: 601px) { body:not(.edition-2026) .agenda .time { text-align: right; } }
+body:not(.edition-2026) .agenda .break { background: var(--accent); color: #000; }
+
+/* Event Details (newer editions; March 2026 keeps its original layout): indent the text inside each section;
+   the section headers (h2) stay where they are */
+body:not(.edition-2026) .details section > :not(h2) { margin-left: 1.75rem; }
+@media (max-width: 600px) { body:not(.edition-2026) .details section > :not(h2) { margin-left: 1rem; } }
+/* long web addresses typed into the details must wrap instead of widening the page on phones */
+body:not(.edition-2026) .details { overflow-wrap: anywhere; }
+/* the sub-labels (Date, Time, Event Location, Parking, Lodging) sit just 10px in from the left edge of the gold rule; the text under them stays indented */
+body:not(.edition-2026) .details section > h3 { margin-left: 10px; }
+
+/* Organizers page (newer editions): larger intro text; icon badge above each Mission item */
+body.page-event-organizers:not(.edition-2026) .narrow-col .lead { font-size: 1.5rem; line-height: 1.5; }
+@media (max-width: 600px) { body.page-event-organizers:not(.edition-2026) .narrow-col .lead { font-size: 1.25rem; } }
+.mission-icon { display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; margin: 0 0 10px; border-radius: 50%; background: var(--accent); color: #000; }
+.mission-icon .icon { width: 28px; height: 28px; }
+/* Mission items that have an icon are centered (icon, title and description); items without icons (e.g. March 2026) keep their left alignment */
+.mission-grid li:has(.mission-icon) { text-align: center; }
+.mission-grid li:has(.mission-icon) h3 { text-align: center; }
+.mission-grid li:has(.mission-icon) .mission-icon { margin: 0 auto 10px; }

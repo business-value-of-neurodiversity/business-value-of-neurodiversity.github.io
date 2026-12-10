@@ -13,7 +13,7 @@ eleventyComputed:
 <section class="hero">
   <div class="wrap">
     <h1 class="visually-hidden">{{ d.event.title }}{% if d.event.subtitle %}: {{ d.event.subtitle }}{% endif %}</h1>
-    <img class="hero-logo" src="{{ d.event.logo | url }}" alt="{{ d.event.title }}: {{ d.event.subtitle }}. {{ d.event.date }}">
+    <img class="hero-logo" src="{{ d.event.logo | url }}" alt="{% if d.event.logo_alt %}{{ d.event.logo_alt }}{% else %}{{ d.event.title }}: {{ d.event.subtitle }}. {{ d.event.date }}{% endif %}">
     {% if d.home.headline_line1 %}<p class="hero-line"><span class="accent">{{ d.home.headline_line1 }}</span><br>{{ d.home.headline_line2 }}</p>{% endif %}
     {% include "partials/register-button.njk" %}
   </div>
@@ -30,7 +30,22 @@ eleventyComputed:
 </section>
 {% endif %}
 
-{% if d.home.focus_areas | length %}
+{% if d.home.banner_text %}
+<section class="intro-banner">
+  <div class="wrap">
+    <p>{{ d.home.banner_text }}</p>
+  </div>
+</section>
+{% endif %}
+
+{% if d.home.overview_image %}
+<section class="overview-graphic">
+  <div class="wrap">
+    {% if d.home.overview_image_title %}<h2 class="group-title">{{ d.home.overview_image_title }}</h2>{% endif %}
+    <img src="{{ d.home.overview_image | url }}" alt="{{ d.home.overview_image_alt }}">
+  </div>
+</section>
+{% elif d.home.focus_areas | length %}
 <section class="band dark">
   <div class="wrap">
     <h2>{{ d.home.overview_title }}</h2>
@@ -42,7 +57,14 @@ eleventyComputed:
 </section>
 {% endif %}
 
-{% if d.home.audiences | length %}
+{% if d.home.attend_image %}
+<section class="overview-graphic">
+  <div class="wrap">
+    {% if d.home.attend_image_title %}<h2 class="group-title">{{ d.home.attend_image_title }}</h2>{% endif %}
+    <img src="{{ d.home.attend_image | url }}" alt="{{ d.home.attend_image_alt }}">
+  </div>
+</section>
+{% elif d.home.audiences | length %}
 <section class="band">
   <div class="wrap">
     <h2>{{ d.home.attend_title }}</h2>
@@ -57,6 +79,15 @@ eleventyComputed:
       </article>
       {%- endfor %}
     </div>
+  </div>
+</section>
+{% endif %}
+
+{% if d.home.takeaways_image %}
+<section class="overview-graphic">
+  <div class="wrap">
+    {% if d.home.takeaways_image_title %}<h2 class="group-title">{{ d.home.takeaways_image_title }}</h2>{% endif %}
+    <img src="{{ d.home.takeaways_image | url }}" alt="{{ d.home.takeaways_image_alt }}">
   </div>
 </section>
 {% endif %}

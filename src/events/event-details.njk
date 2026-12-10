@@ -16,6 +16,7 @@ eleventyComputed:
   {% if e.registration.prices | length or e.registration.url %}
   <section id="registration">
     <h2>Registration</h2>
+    {% if e.pricing_label %}<h3>{{ e.pricing_label }}</h3>{% endif %}
     <ul class="prices">
       {%- for p in e.registration.prices %}<li><strong>{{ p.label }}:</strong> {{ p.amount }}</li>{% endfor %}
     </ul>
