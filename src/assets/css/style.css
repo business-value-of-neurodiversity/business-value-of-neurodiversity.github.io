@@ -289,13 +289,12 @@ body.edition-2026 {
 /* Edition banner logo: full page width (edge to edge). The March 2026 edition keeps its original
    centered, 620px logo (see body.edition-2026 above), so this only applies to newer editions. */
 body:not(.edition-2026) .hero:has(.hero-logo) { padding: 0; }
-body:not(.edition-2026) .hero:has(.hero-logo) > .wrap { max-width: none; padding: 0; }
+body:not(.edition-2026) .hero:has(.hero-logo) > .wrap { max-width: none; padding: 0 var(--edge-margin); }
 body:not(.edition-2026) .hero:has(.hero-logo) .hero-logo { display: block; width: 100%; height: auto; margin: 0 auto; }
-body:not(.edition-2026) .hero:has(.hero-logo) > .wrap > :not(.hero-logo):not(.visually-hidden) { padding-left: 20px; padding-right: 20px; }
 body:not(.edition-2026) .hero:has(.hero-logo) .cta { padding-bottom: 24px; }
 
 /* Gold highlight banner under an edition logo (text size just above the overview heading: 1.9rem -> 2.1rem; 1.5rem -> 1.65rem on phones) */
-.intro-banner { background: var(--accent); color: #000; text-align: center; padding: 28px 0; }
+.intro-banner { background: var(--accent); color: #000; text-align: center; padding: 28px 0; margin: 0 var(--edge-margin); }
 .intro-banner p { margin: 0 auto; max-width: 900px; font-size: 2.1rem; font-weight: 700; line-height: 1.3; }
 @media (max-width: 600px) { .intro-banner { padding: 22px 0; } .intro-banner p { font-size: 1.65rem; } }
 
@@ -362,3 +361,7 @@ body.page-event-organizers:not(.edition-2026) .narrow-col .lead { font-size: 1.5
 
 /* a screen-reader-only group heading must not show the group-heading rule */
 .speaker-group > h2.visually-hidden { border: 0; padding: 0; margin: 0; }
+
+/* Small white margins at the left and right of the edition banner logo and the gold bar below it */
+:root { --edge-margin: 24px; }
+@media (max-width: 600px) { :root { --edge-margin: 12px; } }
