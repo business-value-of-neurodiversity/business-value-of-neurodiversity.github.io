@@ -7,7 +7,7 @@
   {% endif %}
   <div class="person-body">
     <h3>{{ person.data.name }}{% if person.data.session_role %} <span class="role-tag">{{ person.data.session_role }}</span>{% endif %}</h3>
-    <p class="person-title">{{ person.data.title }}</p>
+    {% if person.data.title %}<p class="person-title">{{ person.data.title }}</p>{% endif %}
     <div class="person-bio">{% if person.bio %}{% for para in person.bio %}<p>{{ para }}</p>{% endfor %}{% else %}{{ person.content | safe }}{% endif %}</div>
   </div>
 </article>

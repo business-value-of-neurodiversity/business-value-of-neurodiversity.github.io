@@ -1,7 +1,7 @@
 ---
 layout: layouts/event.njk
 pagination:
-  data: events
+  data: pageEvents.speakers
   size: 1
   alias: ev
 permalink: "/events/{{ ev.slug }}/speakers/"
@@ -16,7 +16,7 @@ eleventyComputed:
   {% if not groups.length %}<p class="empty">Speakers will be announced here soon.</p>{% endif %}
   {%- for group in groups %}
   <section class="speaker-group">
-    <h2>{{ group.session }}</h2>
+    {% if group.session %}<h2>{{ group.session }}</h2>{% else %}<h2 class="visually-hidden">Speakers</h2>{% endif %}
     {%- for speaker in group.people %}
     {% set person = speaker %}
     {% include "partials/person.njk" %}

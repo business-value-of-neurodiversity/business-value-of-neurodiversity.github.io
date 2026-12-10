@@ -1,0 +1,51 @@
+{
+  "hero_description": "Join us for an interactive, discussion-based session focused on building neuroinclusive workplaces. Whether you are just curious to learn more or ready to take concrete action with your team, this free event is a welcoming space to connect with local leaders, managers, advocates, and workplace allies. Come participate in low-pressure, peer-to-peer discussions to swap ideas, troubleshoot common organizational hurdles, and brainstorm next steps that work for you and your team.",
+  "expect_title": "What to Expect",
+  "expect_items": [
+    {
+      "icon": "award",
+      "title": "Celebrate Wins",
+      "text": "Highlight the ways attendees have already started implementing neuroinclusive practices, drawing from the March forum insights or your own unique experiences."
+    },
+    {
+      "icon": "wrench",
+      "title": "Address Real Barriers",
+      "text": "Candidly discuss the common challenges, pushback, and roadblocks organizations face when trying to build neuroinclusive cultures."
+    },
+    {
+      "icon": "lightbulb",
+      "title": "Crowdsource Solutions",
+      "text": "Brainstorm creative suggestions and offer peer-to-peer support to navigate current workplace hurdles."
+    },
+    {
+      "icon": "map",
+      "title": "Define Your Next Steps",
+      "text": "Walk away with a personalized, actionable game plan, whether that means small shifts you can implement individually or large-scale strategies for your entire organization."
+    }
+  ],
+  "banner_text": "",
+  "overview_image_title": "",
+  "overview_image": "",
+  "overview_image_alt": "",
+  "headline_line1": "",
+  "headline_line2": "",
+  "overview_title": "Event Overview",
+  "focus_areas_title": "Focus Areas",
+  "focus_areas": [],
+  "attend_title": "Who Should Attend",
+  "attend_intro": "",
+  "attend_image_title": "",
+  "attend_image": "",
+  "attend_image_alt": "",
+  "takeaways_image_title": "",
+  "takeaways_image": "",
+  "takeaways_image_alt": "",
+  "audiences": [],
+  "hosts_title": "Hosts, Sponsors, & Organizers",
+  "hosted_by_label": "Hosted By",
+  "sponsors_label": "",
+  "sponsors_link_label": "Our Sponsors",
+  "organizers_blurb": "",
+  "organizers_link_label": "Meet the hosts & organizers",
+  "closing_cta": ""
+}

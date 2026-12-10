@@ -1,7 +1,7 @@
 ---
 layout: layouts/event.njk
 pagination:
-  data: events
+  data: pageEvents.schedule
   size: 1
   alias: ev
 permalink: "/events/{{ ev.slug }}/schedule/"
@@ -22,11 +22,19 @@ eleventyComputed:
     <li class="session">
       <p class="time">{{ item.start }} - {{ item.end }}</p>
       <div>
-        <p class="type">{{ item.type }}</p>
+        {% if item.type %}<p class="type">{{ item.type }}</p>{% endif %}
         <h2>{{ item.title }}</h2>
         {%- if item.speakers %}<p class="who"><strong>{{ item.speakers_label }}:</strong> {{ item.speakers }}</p>{% endif %}
         {%- if item.moderator %}<p class="who"><strong>Moderator:</strong> {{ item.moderator }}</p>{% endif %}
         {%- if item.description %}<p>{{ item.description }}</p>{% endif %}
+        {%- if item.bullets | length %}
+        <ul class="points">
+          {%- for b in item.bullets %}<li>{% if b.title %}<strong>{{ b.title }}:</strong> {% endif %}{{ b.text }}</li>{% endfor %}
+        </ul>
+        {%- endif %}
+        {%- if item.links | length %}
+        <p class="links"><strong>{{ item.links_label or "Links" }}:</strong> {% for l in item.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+        {%- endif %}
       </div>
     </li>
     {%- endif %}

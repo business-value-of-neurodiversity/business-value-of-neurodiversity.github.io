@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Scaffold a new edition of the forum:  npm run new-edition -- 2028 [Month]
+// Scaffold a new edition of the forum:  npm run new-edition -- 2028 [Month] [DisplayYear]
+//   e.g. a second event in one year:     npm run new-edition -- 2026-07 July 2026
 //
 //  * copies the blank data files in scripts/edition-template/ to src/_data/editions/<year>/
 //  * creates src/editions/<year>/{speakers,organizers}/ for people files
@@ -11,12 +12,15 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const [year, month = "March"] = process.argv.slice(2);
-if (!/^\d{4}$/.test(year ?? "")) {
-  console.error("Usage: npm run new-edition -- <YYYY> [MonthName]");
+const [year, month = "March", displayYear] = process.argv.slice(2);
+if (!/^\d{4}(-\d{2})?$/.test(year ?? "")) {
+  console.error("Usage: npm run new-edition -- <YYYY | YYYY-MM> [MonthName] [DisplayYear]");
   process.exit(1);
 }
-const fill = (t) => t.replaceAll("@@YEAR@@", year).replaceAll("March", month);
+// `year` is the edition's slug (folder and URL). Display text uses the month and the year shown to visitors.
+const shownYear = displayYear ?? year.slice(0, 4);
+const fill = (t) =>
+  t.replaceAll("@@YEAR@@", year).replaceAll("@@MONTH@@", month).replaceAll("@@DISPLAY_YEAR@@", shownYear);
 const tpl = path.join(root, "scripts/edition-template");
 const log = (m) => console.log(m);
 

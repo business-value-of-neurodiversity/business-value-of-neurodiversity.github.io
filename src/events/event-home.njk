@@ -1,7 +1,7 @@
 ---
 layout: layouts/event.njk
 pagination:
-  data: events
+  data: pageEvents.home
   size: 1
   alias: ev
 permalink: "/events/{{ ev.slug }}/"
@@ -15,7 +15,7 @@ eleventyComputed:
     <h1 class="visually-hidden">{{ d.event.title }}{% if d.event.subtitle %}: {{ d.event.subtitle }}{% endif %}</h1>
     <img class="hero-logo" src="{{ d.event.logo | url }}" alt="{% if d.event.logo_alt %}{{ d.event.logo_alt }}{% else %}{{ d.event.title }}: {{ d.event.subtitle }}. {{ d.event.date }}{% endif %}">
     {% if d.home.headline_line1 %}<p class="hero-line"><span class="accent">{{ d.home.headline_line1 }}</span><br>{{ d.home.headline_line2 }}</p>{% endif %}
-    {% include "partials/register-button.njk" %}
+    {% if d.event.status != "past" %}{% include "partials/register-button.njk" %}{% endif %}
   </div>
 </section>
 {% else %}
@@ -25,7 +25,32 @@ eleventyComputed:
     {% if d.event.subtitle %}<p class="hero-line"><span class="accent">{{ d.event.subtitle }}</span></p>{% endif %}
     {% if d.event.date %}<p class="lead">{{ d.event.date }}</p>{% endif %}
     {% if d.home.headline_line1 %}<p class="hero-line">{{ d.home.headline_line1 }}<br>{{ d.home.headline_line2 }}</p>{% endif %}
-    {% include "partials/register-button.njk" %}
+    {% if d.event.status != "past" %}{% include "partials/register-button.njk" %}{% endif %}
+  </div>
+</section>
+{% endif %}
+
+{% if d.home.hero_description %}
+<section class="edition-description">
+  <div class="wrap">
+    <p>{{ d.home.hero_description }}</p>
+  </div>
+</section>
+{% endif %}
+
+{% if d.home.expect_items | length %}
+<section class="band">
+  <div class="wrap">
+    <h2>{{ d.home.expect_title }}</h2>
+    <div class="audience-grid four-up">
+      {%- for item in d.home.expect_items %}
+      <article class="audience">
+        {%- if item.icon %}<span class="mission-icon">{% set name = item.icon %}{% include "partials/icon.njk" %}</span>{% endif %}
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </article>
+      {%- endfor %}
+    </div>
   </div>
 </section>
 {% endif %}
@@ -120,7 +145,7 @@ eleventyComputed:
     <h2>{{ d.event.date }}</h2>
     <p class="lead">{{ d.event.time }}{% if d.event.location_detail %} · {{ d.event.location_detail }}, {{ d.event.location_name }}{% endif %}</p>
     <p class="lead">{{ d.home.closing_cta }}</p>
-    {% include "partials/register-button.njk" %}
+    {% if d.event.status != "past" %}{% include "partials/register-button.njk" %}{% endif %}
   </div>
 </section>
 {% endif %}

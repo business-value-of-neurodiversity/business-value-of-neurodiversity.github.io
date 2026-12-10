@@ -1,14 +1,14 @@
 {
-  "menu_label": "March @@YEAR@@",
+  "menu_label": "@@MONTH@@ @@DISPLAY_YEAR@@",
   "status": "planned",
-  "title": "Innovating Pittsburgh @@YEAR@@",
+  "title": "Innovating Pittsburgh @@DISPLAY_YEAR@@",
   "subtitle": "The Business Value of Neurodiversity",
   "description": "",
   "logo": "",
   "logo_alt": "",
   "pricing_label": "Pricing",
   "contact_email": "",
-  "date": "March @@YEAR@@",
+  "date": "@@MONTH@@ @@DISPLAY_YEAR@@",
   "time": "",
   "checkin": "",
   "location_name": "",
@@ -23,5 +23,6 @@
     "url": "",
     "button_label": "Register Here",
     "prices": []
-  }
+  },
+  "hidden_pages": []
 }

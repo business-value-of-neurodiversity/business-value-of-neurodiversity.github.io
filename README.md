@@ -72,6 +72,14 @@ The **March 2026 edition keeps its original red/black look**: every edition page
 npm run new-edition -- 2028          # or: npm run new-edition -- 2028 October
 ```
 
+A second event in the same year (e.g. the July 2026 Virtual Meetup) uses a slug with the month:
+`npm run new-edition -- 2026-07 July 2026`.
+
+Per-edition options in its `event.json` (no template changes needed):
+- `"status": "past"` puts it in the Past Events menu and hides the Register button on its home page.
+- `"hidden_pages": ["event-details", "event-sponsors"]` switches pages off (they are not built and vanish from the edition's nav). Also editable in the CMS.
+- `"theme": "legacy-2026"` gives it the original red/black March 2026 look instead of black and gold.
+
 This creates blank data for the edition, registers it in the Events menu, and adds its forms to the CMS.
 Editors then fill it in at `/admin` and switch its **Status** from `planned` to `published` when ready.
 Commit the result. (March 2027 was created this way.)

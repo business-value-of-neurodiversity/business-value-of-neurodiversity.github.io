@@ -1,0 +1,56 @@
+{
+  "title": "Event Agenda",
+  "tagline": "",
+  "low_sensory": "",
+  "items": [
+    {
+      "start": "9:00am",
+      "end": "9:30am",
+      "type": "",
+      "title": "Welcome & Framing the Discussion",
+      "speakers_label": "Speakers",
+      "speakers": "Steve Wray, Christopher Pitstick",
+      "bullets": [
+        {
+          "text": "Steve Wray, will share insights on how neuroinclusion acts as a powerful driver of business value and its role in unlocking opportunities for all Pittsburgh residents."
+        },
+        {
+          "text": "Christopher Pitstick, a self-advocate and neuroinclusion leader, will share their personal experiences navigating the workforce, highlighting the profound impact of neuroinclusive environments and the practical work they have done to build them."
+        }
+      ]
+    },
+    {
+      "start": "9:30am",
+      "end": "9:40am",
+      "type": "",
+      "title": "Wins & Challenges",
+      "bullets": [
+        {
+          "text": "We’ll celebrate our collective progress in building neuroinclusive workplaces while openly discussing barriers we still need to overcome. Let’s discuss what neuroinclusive practices you’re using and challenges you might be facing implementing other practices."
+        }
+      ]
+    },
+    {
+      "start": "9:40am",
+      "end": "10:10am",
+      "type": "",
+      "title": "Brainstorm Next Steps",
+      "bullets": [
+        {
+          "text": "Share insights and perspectives on embedding neuroinclusion into your organization or daily workflow. Collaborate with fellow attendees to troubleshoot challenges and define your next actionable steps"
+        }
+      ]
+    },
+    {
+      "start": "10:10am",
+      "end": "10:25am",
+      "type": "",
+      "title": "Takeaways, Announcements, & Closing",
+      "bullets": [
+        {
+          "text": "We’ll come together to share takeaways from this event. Organizers will provide everyone with an opportunity to share feedback about this event and share opportunities for ways to continue to engage with this work."
+        }
+      ]
+    }
+  ]
+}

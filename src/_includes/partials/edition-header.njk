@@ -7,9 +7,12 @@
     <p class="edition-name"><a href="{{ ('/events/' + ev.slug + '/') | url }}">{{ ed.event.title }}</a>{% if ed.event.date %} <span>· {{ ed.event.date }}</span>{% endif %}</p>
     <nav aria-label="{{ ed.event.menu_label }} sections" id="edition-nav">
       <ul class="edition-nav">
+        {%- set hidden = ed.event.hidden_pages or [] %}
         {%- for item in site.edition_nav %}
         {%- set href = '/events/' + ev.slug + '/' + item.path %}
+        {%- if (item.path | replace("/", "") or "home") not in hidden %}
         <li><a href="{{ href | url }}"{% if page.url == href %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        {%- endif %}
         {%- endfor %}
       </ul>
     </nav>

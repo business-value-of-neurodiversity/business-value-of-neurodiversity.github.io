@@ -38,7 +38,7 @@ permalink: /
   <div class="wrap">
     <p class="eyebrow">{{ series.upcoming_eyebrow }}</p>
     <h2 id="upcoming-heading">{{ ev.title }}</h2>
-    {%- if ev.subtitle %}<p class="when">{{ ev.subtitle }}</p>{% endif %}
+    {%- if ev.subtitle %}<p class="when subtitle">{{ ev.subtitle }}</p>{% endif %}
     {%- if ev.date %}<p class="when">{{ ev.date }}{% if ev.time %} · {{ ev.time }}{% endif %}</p>{% endif %}
     {%- if ev.location_name %}<p>{% if ev.location_detail %}{{ ev.location_detail }}, {% endif %}{{ ev.location_name }}</p>{% endif %}
     {%- if ev.status == "planned" %}<p>{{ series.upcoming_pending }}</p>{% endif %}

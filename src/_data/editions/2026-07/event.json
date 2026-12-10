@@ -1,0 +1,32 @@
+{
+  "menu_label": "July 2026",
+  "status": "past",
+  "title": "Innovating Pittsburgh 2026 Virtual Meetup",
+  "subtitle": "Free | Discussion-Based | Open to Everyone",
+  "description": "",
+  "logo": "/assets/images/editions/2026-07/virtual-meetup-logo.png",
+  "logo_alt": "Innovating Pittsburgh: The Business Value of Neurodiversity. Virtual Meet-Up. Free, discussion-based, open to everyone. July 27, 2026.",
+  "pricing_label": "Pricing",
+  "contact_email": "",
+  "date": "July 27, 2026",
+  "time": "",
+  "checkin": "",
+  "location_name": "",
+  "location_detail": "",
+  "location_room": "",
+  "location_address": "",
+  "parking_garage_name": "",
+  "parking_garage_address": "",
+  "street_parking": "",
+  "lodging": [],
+  "registration": {
+    "url": "",
+    "button_label": "Register Here",
+    "prices": []
+  },
+  "theme": "legacy-2026",
+  "hidden_pages": [
+    "event-details",
+    "event-sponsors"
+  ]
+}
